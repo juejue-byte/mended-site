@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Support &amp; FAQ — Mended</title>
+  <style>
+    :root {
+      --canvas: #F3EFE7;
+      --surface: #FAF8F4;
+      --ink: #1E1B1A;
+      --muted: #6E655D;
+      --gold: #B8832E;
+      --err: #B0523A;
+      --hairline: rgba(30, 27, 26, 0.12);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif;
+      background: var(--canvas);
+      color: var(--ink);
+      line-height: 1.65;
+    }
+    .wrap { max-width: 740px; margin: 0 auto; padding: 32px 22px 72px; }
+    nav {
+      display: flex; justify-content: space-between; align-items: center;
+      border-bottom: 1px solid var(--hairline); padding-bottom: 16px; margin-bottom: 34px;
+    }
+    .brand {
+      font-family: Georgia, "New York", serif; font-size: 21px; font-weight: 500;
+      text-decoration: none; color: var(--ink);
+    }
+    .nav-links { display: flex; gap: 22px; font-size: 14px; font-weight: 500; }
+    .nav-links a { color: var(--muted); text-decoration: none; }
+    h1 { font-family: Georgia, "New York", serif; font-size: 34px; font-weight: 500; margin: 0 0 8px; }
+    h2 { font-family: Georgia, "New York", serif; font-size: 22px; font-weight: 500; margin: 34px 0 14px; }
+    .faq-item {
+      background: var(--surface); border: 1px solid var(--hairline);
+      border-radius: 16px; padding: 16px 18px; margin-bottom: 12px;
+    }
+    .faq-item strong { display: block; margin-bottom: 4px; font-size: 15px; }
+    .faq-item p { margin: 0; font-size: 14px; color: var(--muted); }
+    .form-card {
+      background: var(--surface); border: 1px solid var(--hairline);
+      border-radius: 18px; padding: 24px; margin-top: 14px;
+    }
+    label {
+      display: block; font-size: 13px; font-weight: 600;
+      margin: 14px 0 6px; color: var(--ink);
+    }
+    select, input, textarea {
+      width: 100%; padding: 12px 14px; font-size: 15px; font-family: inherit;
+      border: 1px solid var(--hairline); border-radius: 10px;
+      background: #FFFFFF; color: var(--ink);
+    }
+    textarea { min-height: 130px; resize: vertical; }
+    button {
+      margin-top: 18px; width: 100%; min-height: 50px; background: var(--gold); color: #FFF;
+      font-size: 16px; font-weight: 600; border: none; border-radius: 12px; cursor: pointer;
+    }
+    button:disabled { opacity: 0.6; cursor: not-allowed; }
+    #form-status { margin-top: 14px; font-size: 14px; font-weight: 600; }
+    .ok { color: #2B6B4A; }
+    .err { color: var(--err); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="./index.html">Mended</a>
+      <div class="nav-links">
+        <a href="./privacy.html">Privacy</a>
+        <a href="./support.html#contact">Support</a>
+      </div>
+    </nav>
+
+    <h1>Mended Support</h1>
+    <p style="color:var(--muted);">Answers to common questions, plus our direct support form below.</p>
+
+    <h2>Frequently Asked Questions</h2>
+    <div class="faq-item">
+      <strong>Where are my journal entries stored?</strong>
+      <p>100% locally on your iPhone. Mended never uploads your entries to any server, and you can export your full journal as Markdown or JSON anytime for free in Reflections &rarr; Settings.</p>
+    </div>
+    <div class="faq-item">
+      <strong>Do I have to mend a crack right away?</strong>
+      <p>No. You can leave a cracked vessel resting on your Studio table for hours or overnight and return to seal it in gold whenever you feel steadier.</p>
+    </div>
+    <div class="faq-item">
+      <strong>How do I restore or manage Mended Pro?</strong>
+      <p>Open <strong>Reflections &rarr; Settings</strong> inside Mended and tap <strong>Restore Purchases</strong> or <strong>Manage Subscription</strong>.</p>
+    </div>
+    <div class="faq-item">
+      <strong>How do I erase all my local data?</strong>
+      <p>Open <strong>Reflections &rarr; Settings &rarr; Reset All Local Data</strong>. Please note that resetting local data does not cancel an active Apple subscription—cancel subscriptions in Apple Account Settings.</p>
+    </div>
+
+    <h2 id="contact">Contact Support</h2>
+    <div class="form-card">
+      <p style="margin-top:0;color:var(--muted);font-size:14px;">Send a message directly to the Mended support team. Include your reply email so we can get back to you.</p>
+      <form id="support-form" action="https://api.web3forms.com/submit" method="POST">
+        <input type="hidden" name="access_key" value="22474bc3-3b7b-4eb6-ac8c-f58f72166434" />
+        <input type="hidden" name="from_name" value="Mended Support" />
+        <input type="hidden" name="app" value="Mended (iOS)" />
+        <input type="checkbox" name="botcheck" style="display:none;" tabindex="-1" autocomplete="off" />
+
+        <label for="email">Your Email (so we can reply)</label>
+        <input id="email" name="email" type="email" required autocomplete="email" placeholder="you@example.com" />
+
+        <label for="topic">Topic</label>
+        <select id="topic" name="topic" required>
+          <option value="Purchases & Mended Pro">Purchases &amp; Mended Pro</option>
+          <option value="3D Vessel or Studio Issue">3D Vessel or Studio Issue</option>
+          <option value="Export & Privacy Question">Export &amp; Privacy Question</option>
+          <option value="Feedback or Suggestion">Feedback or Suggestion</option>
+          <option value="General Question">General Question</option>
+        </select>
+
+        <label for="subject-input">Subject</label>
+        <input id="subject-input" type="text" required maxlength="140" placeholder="Short summary" />
+
+        <label for="message">How can we help?</label>
+        <textarea id="message" name="message" required minlength="8" maxlength="2500" placeholder="Describe your question or issue..."></textarea>
+
+        <button id="submit-btn" type="submit">Send Support Message</button>
+        <div id="form-status" role="status" aria-live="polite"></div>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    const form = document.getElementById("support-form");
+    const statusEl = document.getElementById("form-status");
+    const submitBtn = document.getElementById("submit-btn");
+
+    form.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      statusEl.textContent = "";
+      statusEl.className = "";
+      submitBtn.disabled = true;
+      submitBtn.textContent = "Sending…";
+
+      const topic = document.getElementById("topic").value;
+      const summary = document.getElementById("subject-input").value.trim();
+      const data = new FormData(form);
+      data.append("subject", "[Mended] " + topic + ": " + summary);
+
+      try {
+        const res = await fetch("https://api.web3forms.com/submit", {
+          method: "POST",
+          body: data,
+          headers: { "Accept": "application/json" },
+        });
+        const json = await res.json();
+        if (res.ok && json.success) {
+          form.reset();
+          statusEl.textContent = "Thanks — your message has been sent. We'll reply to your email soon.";
+          statusEl.className = "ok";
+        } else {
+          throw new Error(json.message || "Unable to send right now.");
+        }
+      } catch (_err) {
+        statusEl.textContent = "Couldn't send right now. Please try again in a moment.";
+        statusEl.className = "err";
+      } finally {
+        submitBtn.disabled = false;
+        submitBtn.textContent = "Send Support Message";
+      }
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — Mended</title>
+  <style>
+    :root {
+      --canvas: #F3EFE7;
+      --surface: #FAF8F4;
+      --ink: #1E1B1A;
+      --muted: #6E655D;
+      --gold: #B8832E;
+      --hairline: rgba(30, 27, 26, 0.10);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif;
+      background: var(--canvas);
+      color: var(--ink);
+      line-height: 1.7;
+    }
+    .wrap { max-width: 740px; margin: 0 auto; padding: 32px 22px 72px; }
+    nav {
+      display: flex; justify-content: space-between; align-items: center;
+      border-bottom: 1px solid var(--hairline); padding-bottom: 16px; margin-bottom: 36px;
+    }
+    .brand {
+      font-family: Georgia, "New York", serif; font-size: 21px; font-weight: 500;
+      text-decoration: none; color: var(--ink);
+    }
+    .nav-links { display: flex; gap: 22px; font-size: 14px; font-weight: 500; }
+    .nav-links a { color: var(--muted); text-decoration: none; }
+    h1 { font-family: Georgia, "New York", serif; font-size: 34px; font-weight: 500; margin: 0 0 8px; }
+    h2 { font-family: Georgia, "New York", serif; font-size: 21px; font-weight: 500; margin: 32px 0 10px; }
+    p, li { color: #3A3531; font-size: 15px; }
+    .meta { color: var(--muted); font-size: 13px; margin-bottom: 24px; }
+    .box {
+      background: var(--surface); border: 1px solid var(--hairline);
+      border-radius: 16px; padding: 18px 20px; margin: 20px 0;
+    }
+    a { color: var(--gold); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="./index.html">Mended</a>
+      <div class="nav-links">
+        <a href="./privacy.html">Privacy</a>
+        <a href="./support.html#contact">Support</a>
+      </div>
+    </nav>
+
+    <h1>Privacy Policy</h1>
+    <p class="meta">Effective Date: December 21, 2026 &middot; App: Mended: Kintsugi Journal (iOS)</p>
+
+    <div class="box">
+      <strong>Short version:</strong> Your journal entries, ceramic vessels, weight tags, and hindsight notes stay <strong>100% on your iPhone</strong>. Mended has no user accounts, no cloud database, no third-party advertising SDKs, and never tracks you across apps or websites.
+    </div>
+
+    <h2>1. Journal Data Stored On Your Device</h2>
+    <p>
+      Everything you write in Mended—including cracks, mends, hindsight notes, vessel names, and local preferences—is stored exclusively on your device using Apple SwiftData and UserDefaults. We cannot read, access, or recover your journal entries.
+    </p>
+
+    <h2>2. Subscriptions &amp; Paywall Telemetry (StoreKit 2 &amp; Superwall)</h2>
+    <p>
+      Mended uses Apple StoreKit 2 for in-app purchases and SuperwallKit to present subscription options. To deliver and measure paywall functionality without identifying you personally, SuperwallKit processes the following non-linked data (never used for cross-app tracking, <code>NSPrivacyTracking = false</code>):
+    </p>
+    <ul>
+      <li><strong>Purchase History:</strong> Subscription and lifetime unlock events (App Functionality &amp; Analytics, not linked to your identity).</li>
+      <li><strong>Product Interaction:</strong> Paywall presentation and conversion events (Analytics, not linked to your identity).</li>
+      <li><strong>Device ID:</strong> Anonymous identifierForVendor (IDFV) and a random alias ID (App Functionality &amp; Analytics, not linked to your identity).</li>
+      <li><strong>Starter Glaze Preference:</strong> Your chosen onboarding glaze name (e.g., Tenmoku) for paywall display (App Functionality, not linked to your identity).</li>
+    </ul>
+    <p>Your journal text is never transmitted to Superwall or any external server.</p>
+
+    <h2>3. Device Permissions</h2>
+    <ul>
+      <li><strong>Face ID (Optional):</strong> Used only if you enable biometric lock in Settings. Authentication is handled locally by iOS.</li>
+      <li><strong>Photos (Optional):</strong> Used only when you choose to save a Keepsake Card image to your Photo Library.</li>
+      <li><strong>Notifications (Optional):</strong> Used only if you turn on a gentle local daily reminder in Settings.</li>
+    </ul>
+
+    <h2>4. Data Export &amp; Local Reset</h2>
+    <p>
+      You can export all of your journal entries at any time for free as Markdown or JSON in <strong>Reflections &rarr; Settings</strong>. You can permanently erase all vessels, seams, local preferences, and your anonymous Superwall alias via <strong>Settings &rarr; Reset All Local Data</strong>. Note that resetting local data does not cancel an active Apple subscription—manage or cancel subscriptions in <a href="https://apps.apple.com/account/subscriptions">Apple Account Settings</a>.
+    </p>
+
+    <h2>5. Terms of Use &amp; Wellness Notice</h2>
+    <p>
+      Use of Mended is governed by the <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple Standard End User License Agreement (EULA)</a>. Mended is a reflective journaling practice and is not a substitute for professional medical or mental health care.
+    </p>
+
+    <h2>6. Contact</h2>
+    <p>
+      If you have any questions about this Privacy Policy, please reach us through our <a href="./support.html#contact">Support Contact Form</a>.
+    </p>
+  </div>
+</body>
+</html>
